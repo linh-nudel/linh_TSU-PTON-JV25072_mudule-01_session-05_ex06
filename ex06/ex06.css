@@ -1,0 +1,11 @@
+body {
+    margin: 20px;
+    background-color: #f9f9f9;
+}
+.news-item {
+    width: 300px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    background-color
+}
